@@ -1,32 +1,43 @@
-# Python SOC Log Analysis Scripts
+# Python SOC Log Analysis
 
-This project contains beginner-friendly Python scripts used to analyze authentication logs, similar to tasks performed by Security Operations Center (SOC) analysts.
+**Author:** Kazeem Adeola Abayomi  
+**GitHub:** [https://github.com/adeschrodinger](https://github.com/adeschrodinger)  
+**LinkedIn:** [https://www.linkedin.com/in/kazeem-abayomi-87188267](https://www.linkedin.com/in/kazeem-abayomi-87188267)
 
-## Tools & Skills Used
-- Python (file handling, loops, conditionals)
-- Linux command line
-- Log analysis (auth.log)
-- SSH brute-force detection concepts
+---
 
-## Scripts Included
+## Overview
 
-### 1. basic_log_counter.py
-Counts failed login attempts in an authentication log file.
+This project contains **SOC-focused Python scripts** designed for **authentication log monitoring and analysis**.  
 
-### 2. failed_login_alert.py
-Raises an alert when failed login attempts exceed a defined threshold.
+It demonstrates hands-on skills in:
 
-### 3. ssh_failed_login_parser.py
-Parses real-world SSH authentication logs and extracts failed login attempts.
+- Parsing SSH authentication logs  
+- Detecting failed login attempts  
+- Sending alerts for suspicious activity  
+- Using Python for basic SOC automation  
 
-### 4. soc_work.py
-A combined SOC-style script for monitoring authentication activity.
+This was part of a **self-directed 30-day cybersecurity journey** using Kali Linux, Nmap, Wireshark, and Snort.
 
-## Sample Log
-`auth.log` contains simulated SSH authentication log entries for testing.
+---
 
-## Learning Outcome
-- Understand real-world Linux authentication logs
-- Detect suspicious login activity
-- Build Python scripts for SOC monitoring tasks
+## Project Structure
 
+| File | Description |
+|------|-------------|
+| `basic_log_counter.py` | Counts all failed login attempts in a log file |
+| `failed_login_alert.py` | Alerts when failed login attempts exceed a threshold |
+| `ssh_failed_login_parser.py` | Parses SSH authentication logs for failed login attempts |
+| `soc_work.py` | Additional SOC practice scripts |
+| `auth.log` | Sample authentication log (anonymized for demonstration) |
+| `README.md` | Project documentation |
+
+---
+
+## Usage
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/adeschrodinger/python-soc-log-analysis.git
+cd python-soc-log-analysis
